@@ -48,4 +48,4 @@ The workflow allows you to choose the deployment environment (UAT or prod) via m
            options:
              - UAT
              - prod
-    <YML>
+     <YML>
