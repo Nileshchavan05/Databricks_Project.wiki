@@ -59,6 +59,7 @@ When manually triggering the workflow, GitHub will prompt for this input.
          id-token: write
          contents: read
     <YAML> 
+
 These permissions allow GitHub to authenticate with cloud providers using OpenID Connect.
 
 
@@ -70,8 +71,8 @@ These permissions allow GitHub to authenticate with cloud providers using OpenID
           runs-on: ubuntu-latest
    <YAML>
 
-ubuntu-latest is the virtual machine used to run the deployment.
-Use actions/checkout@v4 to clone the repository
+
+ubuntu-latest is the virtual machine used to run the deployment.Use actions/checkout@v4 to clone the repository
 
    <YAML>
       name: Checkout code
