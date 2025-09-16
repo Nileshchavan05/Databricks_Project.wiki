@@ -3,7 +3,7 @@
    using GitHub Actions and Databricks CLI.
 
 
-##  🧩 High-Level Setup Steps
+## 🧩 High-Level Setup Steps
 
 1. Setup Databricks Production Environment
 2. Configure GitHub Actions using a YAML Workflow File
