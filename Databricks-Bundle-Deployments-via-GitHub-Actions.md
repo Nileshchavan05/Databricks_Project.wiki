@@ -91,3 +91,19 @@ YAML- name: Install Databricks CLI  uses: microsoft/install-databricks-cli@v1.0.
 
 
 ✅ Note: This step installs the Databricks CLI on the Ubuntu runner, enabling CLI-based deployment to the Databricks workspace.
+
+### 7. Deploy Notebooks to Databricks
+After installation, use the CLI to deploy notebooks:
+     
+     <YAML>
+       - name: Import Notebooks
+          uses: microsoft/databricks-import-notebook@v1.0.0
+           with:
+             databricks-host: ${{ secrets.DATABRICKS_HOST }}
+             databricks-token: ${{ secrets.DATABRICKS_TOKEN }}
+             local-path: ./notebooks
+             workspace-path: /Workspace/Production
+     <YAML>
+          
+
+
