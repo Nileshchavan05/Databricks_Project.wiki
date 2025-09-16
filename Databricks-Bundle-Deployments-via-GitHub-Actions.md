@@ -1,9 +1,9 @@
-### 🚀 Databricks Bundle Deployment to Production using GitHub Actions
+# 🚀 Databricks Bundle Deployment to Production using GitHub Actions## 🚀 Databricks Bundle Deployment to Production using GitHub Actions
    This document outlines the steps to set up a CI/CD pipeline for deploying Databricks notebooks to a production environment
    using GitHub Actions and Databricks CLI.
 
 
-### 🧩 High-Level Setup Steps
+##  🧩 High-Level Setup Steps
 
 1. Setup Databricks Production Environment
 2. Configure GitHub Actions using a YAML Workflow File
@@ -12,9 +12,9 @@
 5. Walkthrough of .github/workflows/Databricks_CICD.yml
 
 
-### 🏗️ Step-by-Step Breakdown
+## ### 🏗️ Step-by-Step Breakdown
 
-# 1. Setup Databricks Production Environment
+### 1. Setup Databricks Production Environment
 
  Create a Databricks workspace in Azure.
 
@@ -23,7 +23,7 @@
  Note down the workspace URL and PAT for use in GitHub secrets.
 
 
-# 2. GitHub Actions Setup
+###  2. GitHub Actions Setup
 
 Create a workflow file at:
 .github/workflows/Databricks_CICD.yml
