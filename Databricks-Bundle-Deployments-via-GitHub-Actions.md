@@ -30,16 +30,16 @@ Create a workflow file at:
 
     Replace the following placeholders with actual values from your Azure Databricks setup:
 
-    <YML> Ref Databricks_CICD.yml
+    <YAML> Ref Databricks_CICD.yml
       DATABRICKS_HOST: <DatabricksWorkSpaceURL>
       DATABRICKS_TOKEN: <PersonalAccessToken
-    <YML>
+    <YAML>
   
 ### 3. Input Parameters for Environment Selection
 
 The workflow allows you to choose the deployment environment (UAT or prod) via manual input:
      
-    <YML>
+    <YAML>
       inputs:
         environment:
            description: 'Select environment to deploy'
@@ -48,4 +48,14 @@ The workflow allows you to choose the deployment environment (UAT or prod) via m
            options:
              - UAT
              - prod
-     <YML>
+     <YAML>
+When manually triggering the workflow, GitHub will prompt for this input.
+
+
+### 4. Permissions Setup
+
+    <YAML>
+      permissions:
+         id-token: write
+         contents: read
+    <YAML> 
