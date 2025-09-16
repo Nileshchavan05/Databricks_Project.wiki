@@ -68,3 +68,12 @@ These permissions allow GitHub to authenticate with cloud providers using OpenID
          deploy:
           runs-on: ubuntu-latest
    <YAML>
+
+ubuntu-latest is the virtual machine used to run the deployment.
+Use actions/checkout@v4 to clone the repository
+
+   <YAML>
+      name: Checkout code
+        uses: actions/checkout@v4
+   <YAML>
+ 
