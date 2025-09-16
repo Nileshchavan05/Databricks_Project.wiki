@@ -62,7 +62,8 @@ When manually triggering the workflow, GitHub will prompt for this input.
 These permissions allow GitHub to authenticate with cloud providers using OpenID Connect.
 
 
-5. Job Definition and Deployment Process
+### 5. Job Definition and Deployment Process
+
    <YAML>
        jobs:
          deploy:
