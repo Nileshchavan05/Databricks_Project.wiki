@@ -13,7 +13,8 @@
 
 
 ### 🏗️ Step-by-Step Breakdown
-1. Setup Databricks Production Environment
+
+# 1. Setup Databricks Production Environment
 
  Create a Databricks workspace in Azure.
 
@@ -22,7 +23,8 @@
  Note down the workspace URL and PAT for use in GitHub secrets.
 
 
-2. GitHub Actions Setup
+# 2. GitHub Actions Setup
+
 Create a workflow file at:
 .github/workflows/Databricks_CICD.yml
 
