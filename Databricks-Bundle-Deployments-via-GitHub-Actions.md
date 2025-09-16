@@ -65,11 +65,11 @@ These permissions allow GitHub to authenticate with cloud providers using OpenID
 
 ### 5. Job Definition and Deployment Process
 
-   <YAML>
-       jobs:
-         deploy:
-          runs-on: ubuntu-latest
-   <YAML>
+     <YAML>
+        jobs:
+           deploy:
+            runs-on: ubuntu-latest
+     <YAML>
 
 
 ubuntu-latest is the virtual machine used to run the deployment.Use actions/checkout@v4 to clone the repository
