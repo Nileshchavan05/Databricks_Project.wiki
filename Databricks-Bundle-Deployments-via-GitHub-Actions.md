@@ -27,7 +27,9 @@
 
 Create a workflow file at:
    .github/workflows/Databricks_CICD.yml
+
     Replace the following placeholders with actual values from your Azure Databricks setup:
+
     <YAML> Ref Databricks_CICD.yml
       DATABRICKS_HOST: <DatabricksWorkSpaceURL>
       DATABRICKS_TOKEN: <PersonalAccessToken
