@@ -83,5 +83,10 @@ ubuntu-latest is the virtual machine used to run the deployment.Use actions/chec
 To install the Databricks CLI, use the official GitHub Action provided by Microsoft:
 YAML- name: Install Databricks CLI  uses: microsoft/install-databricks-cli@v1.0.0Show more lines
 
+    <YAML>
+       - name: Install Databricks CLI
+           uses: microsoft/install-databricks-cli@v1.0.0
+    <YAML>
+
 
 ✅ Note: This step installs the Databricks CLI on the Ubuntu runner, enabling CLI-based deployment to the Databricks workspace.
