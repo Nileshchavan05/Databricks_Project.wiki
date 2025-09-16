@@ -1,4 +1,4 @@
-# 🚀 Databricks Bundle Deployment to Production using GitHub Actions## 🚀 Databricks Bundle Deployment to Production using GitHub Actions
+# 🚀 Databricks Bundle Deployment to Production using GitHub Actions
    This document outlines the steps to set up a CI/CD pipeline for deploying Databricks notebooks to a production environment
    using GitHub Actions and Databricks CLI.
 
