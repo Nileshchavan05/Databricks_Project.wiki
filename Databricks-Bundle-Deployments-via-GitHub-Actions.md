@@ -15,9 +15,12 @@
 ### 🏗️ Step-by-Step Breakdown
 1. Setup Databricks Production Environment
 
-> Create a Databricks workspace in Azure.
-> Generate a Personal Access Token (PAT) from your Databricks account.
-> Note down the workspace URL and PAT for use in GitHub secrets.
+ Create a Databricks workspace in Azure.
+
+ Generate a Personal Access Token (PAT) from your Databricks account.
+
+ Note down the workspace URL and PAT for use in GitHub secrets.
+
 
 2. GitHub Actions Setup
 Create a workflow file at:
