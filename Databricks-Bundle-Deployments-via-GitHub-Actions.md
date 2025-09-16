@@ -59,3 +59,12 @@ When manually triggering the workflow, GitHub will prompt for this input.
          id-token: write
          contents: read
     <YAML> 
+These permissions allow GitHub to authenticate with cloud providers using OpenID Connect.
+
+
+5. Job Definition and Deployment Process
+   <YAML>
+       jobs:
+         deploy:
+          runs-on: ubuntu-latest
+   <YAML>
