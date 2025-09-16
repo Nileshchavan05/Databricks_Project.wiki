@@ -10,3 +10,15 @@
 3. Deploy Notebooks via Databricks CLI
 4. Enable CI/CD Workflows using Databricks Repos
 5. Walkthrough of .github/workflows/Databricks_CICD.yml
+
+
+### 🏗️ Step-by-Step Breakdown
+1. Setup Databricks Production Environment
+
+Create a Databricks workspace in Azure.
+Generate a Personal Access Token (PAT) from your Databricks account.
+Note down the workspace URL and PAT for use in GitHub secrets.
+
+2. GitHub Actions Setup
+Create a workflow file at:
+.github/workflows/Databricks_CICD.yml
