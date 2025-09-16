@@ -12,7 +12,7 @@
 5. Walkthrough of .github/workflows/Databricks_CICD.yml
 
 
-## ### 🏗️ Step-by-Step Breakdown
+## 🏗️ Step-by-Step Breakdown
 
 ### 1. Setup Databricks Production Environment
 
